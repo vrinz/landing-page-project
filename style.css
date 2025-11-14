@@ -2,8 +2,6 @@ body {
     font-family: 'Roboto', 'Open Sans', 'Helvetica Neue', sans-serif;
     margin: 0 auto;
     height: 100svh;
-    overflow: hidden;
-    
   }
 
 .header-container,
